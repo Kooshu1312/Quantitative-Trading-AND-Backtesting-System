@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 import "./style.css";
 
-const API = "http://127.0.0.1:8000";
+const API = (import.meta.env.VITE_API_URL || "http://127.0.0.1:8000").replace(/\/$/, "");
 const strategyOptions = [
   ["sma_crossover", "Moving Average Crossover", "Compares a fast and slow average price."],
   ["momentum", "Momentum", "Checks how strongly price has moved recently."],
